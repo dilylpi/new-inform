@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лучшие страны для путешествия 2026(К.Д)</title>
+    <style>
+        :root {
+            --primary: #0f172a;
+            --accent: #94a3b8;
+            --gold: #b59410;
+            --white: #ffffff;
+        }
+
+        * { box-sizing: border-box; }
+        body { font-family: 'Georgia', serif; line-height: 1.8; margin: 0; color: var(--primary); background: #fff; scroll-behavior: smooth; }
+
+        /* Видео-баннер */
+        .hero {
+            position: relative;
+            height: 70vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            overflow: hidden;
+            background: #000;
+        }
+        .hero-video {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            min-width: 100%;
+            min-height: 100%;
+            width: auto;
+            height: auto;
+            transform: translate(-50%, -50%);
+            opacity: 0.5;
+            z-index: 1;
+        }
+        .hero-content { position: relative; z-index: 2; text-align: center; }
+        .hero-content h1 { font-size: 3.5rem; margin-bottom: 0; font-weight: normal; }
+
+        /* Навигация */
+        nav { background: var(--white); border-bottom: 1px solid #eee; padding: 20px 5%; display: flex; justify-content: space-between; position: sticky; top: 0; z-index: 100; }
+        .nav-links a { text-decoration: none; color: var(--primary); margin-left: 25px; font-family: sans-serif; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; }
+
+        .container { max-width: 1000px; margin: auto; padding: 60px 20px; }
+
+        /* Аудио-блок */
+        .audio-guide {
+            background: #f8fafc;
+            padding: 30px;
+            border: 1px solid #e2e8f0;
+            margin-bottom: 50px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        .audio-guide h3 { margin: 0; font-family: sans-serif; font-size: 1rem; }
+
+        /* Секции стран */
+        .country-card { margin-bottom: 80px; }
+        .country-card h2 { font-size: 2rem; border-bottom: 1px solid var(--gold); padding-bottom: 10px; }
+        .external-link { color: var(--gold); text-decoration: none; font-family: sans-serif; font-size: 0.9rem; font-weight: bold; }
+        .external-link:hover { text-decoration: underline; }
+
+        /* Таблица */
+        table { width: 100%; border-collapse: collapse; margin-top: 30px; font-family: sans-serif; }
+        th { background: #f1f5f9; text-align: left; padding: 15px; border-bottom: 2px solid var(--primary); }
+        td { padding: 15px; border-bottom: 1px solid #eee; }
+
+        /* Форма */
+        .contact-form { background: var(--primary); color: white; padding: 50px; text-align: center; }
+        .contact-form input, .contact-form button { padding: 12px; width: 300px; margin: 10px; border: none; }
+        .contact-form button { background: var(--gold); color: white; cursor: pointer; text-transform: uppercase; font-weight: bold; }
+
+        footer { padding: 40px; text-align: center; font-size: 0.8rem; color: #666; }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div style="font-weight: bold; letter-spacing: 2px;">GLOBAL TRAVEL</div>
+    <div class="nav-links">
+        <a href="#guide">Аудио-находка</a>
+        <a href="#countries">Страны</a>
+        <a href="#stats">Статистика</a>
+        <a href="#order">Запрос</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <!-- Видео (замените URL на свое видео при необходимости) -->
+    <video autoplay muted loop playsinline class="hero-video">
+        <source src="videojapan.mp4">
+    </video>
+    <div class="hero-content">
+        <h1>Лучшие страны мира</h1>
+        <p style="font-family: sans-serif; text-transform: uppercase; letter-spacing: 3px;">Приоритетные направления 2026</p>
+    </div>
+</section>
+
+<div class="container">
+    
+    <!-- Аудио плеер -->
+    <section id="guide" class="audio-guide">
+        <div>
+            <h3>Музыка, которая может сопровождать вас в поездке:</h3>
+            <p style="font-size: 0.8rem; color: #64748b; margin: 5px 0;">Обзор подготовлен ученицей 10г класса-Клушевой Дилярой
+</p>
+        </div>
+        <audio controls>
+            <source src="soundtravel.mp3">
+            Ваш браузер не поддерживает аудио.
+        </audio>
+    </section>
+
+    <div id="countries">
+        <article class="country-card">
+            <h2>Япония</h2>
+            <p>Япония возглавила список наиболее востребованных направлений по версии Conde Nast Traveler. Страна предлагает уникальный баланс между сохранением культурного наследия и внедрением интеллектуальных систем управления городом.</p>
+            <p>Основные локации: Токио, Осака, Нара.</p>
+            <a href="https://www.japan.travel" target="_blank" class="external-link">Официальный сайт туризма Японии →</a>
+        </article>
+
+        <article class="country-card">
+            <h2>Казахстан</h2>
+            <p>Согласно отчету Lonely Planet, Казахстан является ключевым направлением в Центральной Азии. Разнообразие климатических зон и упрощенный визовый режим делают страну доступной для международного туризма.</p>
+            <p>Основные локации: Алматы, Чарынский каньон, Боровое.</p>
+            <a href="https://kazakhstan.travel" target="_blank" class="external-link">Портал визитных центров Казахстана →</a>
+        </article>
+
+
+<article class="country-info">
+        <h2>Франция</h2>
+        <p>Франция удерживает статус самой посещаемой страны мира (более 100 млн прибытий ежегодно). В 2025 году акцент смещается на эко-маршруты в долине Луары и Прованс, предлагая туристам отдых в стиле «медленного путешествия» среди виноградников и замков.</p>
+        <a href="https://www.france.fr" target="_blank" class="btn-link">Исследовать Францию</a>
+    </article>
+    </div>
+
+    <section id="stats">
+        <h2>Экономика поездки</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Направление</th>
+                    <th>Средний чек</th>
+                    <th>Виза</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Япония</td>
+                    <td>2500 USD</td>
+                    <td>Электронная</td>
+                </tr>
+                <tr>
+                    <td>Франция</td>
+                    <td>2200 USD</td>
+                    <td>Шенген</td>
+                </tr>
+                <tr>
+                    <td>Казахстан</td>
+                    <td>900 USD</td>
+                    <td>Безвизовый</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+</div>
+
+<section id="order" class="contact-form">
+    <h2>Запрос документации</h2>
+    <p>Введите ваш Email для получения подробного PDF-отчета о выбранной стране.</p>
+    <form id="travelForm">
+        <input type="email" id="userEmail" placeholder="example@mail.com" required>
+        <button type="submit">Отправить запрос</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Все права защищены. Информация предоставлена на основе глобальных туристических рейтингов.</p>
+</footer>
+
+<!-- Скрипты -->
+<script>
+    // Обработка формы
+    document.getElementById('travelForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const email = document.getElementById('userEmail').value;
+        alert('Запрос на адрес ' + email + ' успешно принят. Отчет будет отправлен в течение 24 часов.');
+        this.reset();
+    });
+
+    // Плавное появление элементов при скролле
+    window.addEventListener('scroll', function() {
+        const cards = document.querySelectorAll('.country-card');
+        cards.forEach(card => {
+            const rect = card.getBoundingClientRect();
+            if (rect.top < window.innerHeight - 100) {
+                card.style.opacity = '1';
+                card.style.transform = 'translateY(0)';
+            }
+        });
+    });
+
+    // Инициализация прозрачности для анимации
+    document.querySelectorAll('.country-card').forEach(card => {
+        card.style.opacity = '0';
+        card.style.transform = 'translateY(20px)';
+        card.style.transition = 'all 0.8s ease-out';
+    });
+</script>
+
+</body>
+</html>
